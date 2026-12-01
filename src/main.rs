@@ -14,8 +14,8 @@ fn main() {
     let raw_args: Vec<String> = env::args().collect();
     let args = cli::parse_args();
 
-    // 1. Modo GUI (-g o --gui)
-    if args.gui {
+    // 1. Modo GUI (-g, --gui, o sin argumentos)
+    if args.gui || raw_args.len() <= 1 {
         if let Err(e) = gui::launch_gui() {
             eprintln!("❌ Error iniciando interfaz gráfica en Slint: {}", e);
             process::exit(1);
@@ -23,8 +23,8 @@ fn main() {
         return;
     }
 
-    // 2. Sin argumentos o -h / --help
-    if args.help || raw_args.len() <= 1 {
+    // 2. Ayuda (-h o --help)
+    if args.help {
         cli::print_help();
         return;
     }

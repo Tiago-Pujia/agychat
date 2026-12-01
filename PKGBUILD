@@ -1,6 +1,6 @@
 # Maintainer: Tiago Pujia <tiago@pujia.com>
 pkgname=agychat
-pkgver=2.0.3
+pkgver=2.0.4
 pkgrel=1
 pkgdesc="Antigravity Chat Manager — CLI & Slint Desktop GUI"
 arch=('x86_64')
@@ -32,7 +32,7 @@ package() {
 Name=agychat
 GenericName=Antigravity Chat Manager
 Comment=Gestor de Conversaciones y Ramificación en Vivo para Google Antigravity
-Exec=agychat %F
+Exec=agychat -g
 Icon=agychat
 Type=Application
 Categories=Development;

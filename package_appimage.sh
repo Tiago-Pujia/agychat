@@ -51,7 +51,7 @@ cat << 'DESK' > "$APPDIR/agychat.desktop"
 Name=agychat
 GenericName=Antigravity Chat Manager
 Comment=Gestor de Conversaciones y Ramificación en Vivo para Google Antigravity
-Exec=agychat %F
+Exec=agychat -g
 Icon=agychat
 Type=Application
 Categories=Development;

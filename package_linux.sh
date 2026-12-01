@@ -56,7 +56,7 @@ if [ -f "$APPIMAGETOOL" ] && [ -x "$APPIMAGETOOL" ]; then
 Name=agychat
 GenericName=Antigravity Chat Manager
 Comment=Gestor de Conversaciones y Ramificación en Vivo para Google Antigravity
-Exec=agychat %F
+Exec=agychat -g
 Icon=agychat
 Type=Application
 Categories=Development;
@@ -117,7 +117,7 @@ if command -v dpkg-deb >/dev/null 2>&1; then
 Name=agychat
 GenericName=Antigravity Chat Manager
 Comment=Gestor de Conversaciones y Ramificación en Vivo para Google Antigravity
-Exec=agychat %F
+Exec=agychat -g
 Icon=agychat
 Type=Application
 Categories=Development;
@@ -158,7 +158,7 @@ if command -v rpmbuild >/dev/null 2>&1; then
 Name=agychat
 GenericName=Antigravity Chat Manager
 Comment=Gestor de Conversaciones y Ramificación en Vivo para Google Antigravity
-Exec=agychat %F
+Exec=agychat -g
 Icon=agychat
 Type=Application
 Categories=Development;
@@ -225,7 +225,7 @@ if command -v zstd >/dev/null 2>&1; then
 Name=agychat
 GenericName=Antigravity Chat Manager
 Comment=Gestor de Conversaciones y Ramificación en Vivo para Google Antigravity
-Exec=agychat %F
+Exec=agychat -g
 Icon=agychat
 Type=Application
 Categories=Development;
